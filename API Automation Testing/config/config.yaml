@@ -1,0 +1,4 @@
+base_url : https://test.aigcpop.com
+headers:
+  Content-Type: application/json
+
